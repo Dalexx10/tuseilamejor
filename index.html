@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>eres la mejor💗💗💗</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('fondo.jpeg'); /* Reemplaza con tu imagen */
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .recuadro {
+      background-color: rgba(220, 220, 220, 0.9); /* gris claro con un poco de transparencia */
+      width: 60%;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .recuadro img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    .texto {
+      font-size: 18px;
+      color: #333;
+      white-space: pre-wrap; /* respeta saltos de línea */
+      text-align: justify;
+    }
+
+    /* Cursor parpadeando */
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 20px;
+      background: #333;
+      animation: blink 0.8s infinite;
+      vertical-align: bottom;
+      margin-left: 2px;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="recuadro">
+    <p class="texto" id="maquina"></p>
+    <span class="cursor"></span>
+    <img src="foto.jpeg" alt="Imagen central"> <!-- Reemplaza con tu imagen -->
+  </div>
+
+  <script>
+    const texto = `Amor mio, antes de que cierres esos ojitos tan bellos, queria desearte una linda noche amor mio, pero tambien recordarte que eres la mejor, que me inspiras demasiado a ser mejor, que me siento muy feliz de la gran mujer que eres, ERES UN MUJERON Y UNA CHINGONA. Amor mio aparte de ser mi novia y amarte con todo mi corazon, te admiro demsiado, estoy super orgulloso. Te amo demasiado quiero decirte que te amo demasiado, que te adoro con todo mi corazón mi niña hermosa, que eres mi más grande obsesión y fascinación, me encantas mi niña hermosa.
+recuerda que siempre destacas en todos lados y que siempre seras y eres la mejor amor mio, no solo novia, amiga, hija, nieta, sobrina, hermana. ERES LA MEJOR EN TODOO MI NIÑA 😭😭😭💗💗💗💗💗💗💗💗💗💗 cierra esos ojitos tan bellos que te piden descansar, porque hoy tuviste un día donde has demostrado que eres la mejor en todo lo que haces, mereces descansar sabiendo que te amo, que eres la mejor, que eres muy bonita y nadie te llega. TE AMO MUCHO AMOR DE MI VIDA 😭😭😭💗💗💗💗💗💗💗💗`;
+
+    let i = 0;
+    const speed = 40; // Velocidad en ms (más bajo = más rápido)
+
+    function typeWriter() {
+      if (i < texto.length) {
+        document.getElementById("maquina").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+      }
+    }
+
+    window.onload = typeWriter;
+  </script>
+
+</body>
+</html>
